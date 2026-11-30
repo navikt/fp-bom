@@ -39,7 +39,7 @@
 
         <swagger.version>3.0.0</swagger.version>
 
-        <micrometer.version>1.17.2</micrometer.version>
+        <micrometer.version>1.18.0</micrometer.version>
 
         <hikari.version>7.1.0</hikari.version>
         <flyway.version>13.13.0</flyway.version>
